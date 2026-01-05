@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Referee - Technical Decision Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚖️ Tech Referee</h1>
+            <p>Your neutral technical decision assistant</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>What technical decision are you facing?</h2>
+                <div class="examples">
+                    <p>Examples:</p>
+                    <ul>
+                        <li>"EC2 vs Lambda for a startup with low budget?"</li>
+                        <li>"REST vs GraphQL for a mobile app?"</li>
+                        <li>"SQL vs NoSQL for analytics?"</li>
+                    </ul>
+                </div>
+                
+                <textarea 
+                    id="queryInput" 
+                    placeholder="Describe your technical decision or comparison..."
+                    rows="3"
+                ></textarea>
+                
+                <button id="compareBtn" onclick="submitComparison()">
+                    Get Comparison
+                </button>
+            </div>
+
+            <div id="results" class="results-section" style="display: none;">
+                <h2>📊 Comparison Analysis</h2>
+                <div id="comparisonContent"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Tech Referee helps you understand tradeoffs, not make decisions for you.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

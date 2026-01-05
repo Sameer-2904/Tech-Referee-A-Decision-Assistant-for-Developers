@@ -1,0 +1,16 @@
+{
+  "name": "tech-referee",
+  "version": "1.0.0",
+  "description": "A web-based decision assistant that compares technical options and explains trade-offs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["decision", "comparison", "tech", "referee"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
